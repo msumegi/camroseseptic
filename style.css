@@ -520,6 +520,33 @@ option { color: var(--ink); }
 .thanks { padding-top: 2rem; padding-bottom: 2rem; max-width: 40rem; }
 .thanks h1 { margin-bottom: 0.8rem; }
 
+.prose-block p { max-width: 44rem; }
+.follow-up { margin-top: 1.25rem; max-width: 44rem; }
+.request-help {
+  margin-top: 2rem;
+  padding-top: 1.6rem;
+  border-top: 1px solid var(--line);
+}
+.request-help > p { max-width: 44rem; }
+.request-help ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0 2rem;
+}
+.request-help a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding-block: 0.45rem;
+  font-weight: 600;
+  text-underline-offset: 0.18em;
+}
+@media (min-width: 800px) {
+  .request-help ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
 .site-footer {
   border-top: 1px solid var(--line);
   padding: 1.4rem 0 1.6rem;
